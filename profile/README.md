@@ -1,7 +1,8 @@
-# Código abierto de la Secretaría de Gobierno Digital
+# Repositorio de software del Estado
 
-Este es el espacio donde la Secretaría de Gobierno Digital del Ministerio de Hacienda publica
-software de código abierto para los órganos de la Administración del Estado de Chile.
+Este es el Repositorio de software del Estado: el espacio donde la Secretaría de Gobierno Digital
+del Ministerio de Hacienda publica software de código abierto para los órganos de la
+Administración del Estado de Chile.
 
 Publicamos el código para que las instituciones públicas puedan reutilizarlo, adaptarlo y
 mejorarlo, en lugar de desarrollar o licenciar por separado soluciones para un mismo problema.
