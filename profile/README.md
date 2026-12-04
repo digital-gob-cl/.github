@@ -11,7 +11,8 @@ mejorarlo, en lugar de desarrollar o licenciar por separado soluciones para un m
 
 | Proyecto | Qué es | Estado | Licencia |
 |---|---|---|---|
-| [GesGob](https://github.com/digital-gob-cl/gesgob) | Gestor Documental del Estado: expedientes y documentos electrónicos, procedimientos administrativos, firma e integración con plataformas del Estado | Alfa experimental | AGPL-3.0-or-later |
+| [GesGob](https://github.com/digital-gob-cl/gesgob) | Gestor Documental del Estado: expedientes y documentos electrónicos, procedimientos administrativos, firma e integración con plataformas del Estado | Alfa experimental · [demo](https://gesgob.demo.digital.gob.cl/gestor-expedientes/) | AGPL-3.0-or-later |
+| [ClaveÚnica SDK](https://github.com/digital-gob-cl/cu-sdk) | SDK para integrar el inicio de sesión con ClaveÚnica en el backend de un servicio, en Rust, Python, Bun y Node.js | Versión 0.1.0 | Apache-2.0 |
 
 El catálogo crecerá a medida que se publiquen nuevos proyectos.
 
